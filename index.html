@@ -450,7 +450,7 @@
   };
 
   // =================== MINI DOOM (raycaster) =================
-  Games.doom = function(){
+Games.doom = function(){
     // Tiny raycaster demo — movimento e rotazione, “A” = avanti, “B” = spara (flash)
     const W=canvas.width, H=canvas.height;
     const map = [
@@ -556,7 +556,7 @@
     function reset(){ px=2.5; py=2.5; pa=0; flash=0; setHUD('Mini Doom — Ready'); }
     return {step, draw, start, stop, reset};
   };
-
+  
   // ====== ENGINE LOOP ======
   function startGame(name){
     if(current && current.stop) current.stop();
